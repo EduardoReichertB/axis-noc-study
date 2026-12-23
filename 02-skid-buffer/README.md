@@ -54,7 +54,7 @@ O testbench envia os dados A e B com o consumidor parado no início.
 | 55 ns | A sai, B passa para a principal e `o_e_axis_tready` sobe |
 | 65 ns | B sai e o módulo fica vazio |
 
-![Simulação no GTKWave](onda.png)
+![Simulação no GTKWave](ondas.png)
 
 ## Comparação
 
