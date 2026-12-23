@@ -1,0 +1,31 @@
+# GHDL: biblioteca work e arquivos de compilação
+*.cf
+*.o
+
+# Ondas geradas pela simulação
+*.ghw
+*.vcd
+*.fst
+
+# Quartus: arquivos gerados na síntese
+db/
+incremental_db/
+output_files/
+*.qws
+
+# ModelSim / Questa
+work/
+transcript
+*.wlf
+
+# Python (cocotb e VUnit)
+__pycache__/
+*.pyc
+sim_build/
+vunit_out/
+results.xml
+
+# Editor e sistema
+.vscode/
+*~
+.DS_Store
