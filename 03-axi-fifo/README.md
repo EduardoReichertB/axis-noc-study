@@ -64,7 +64,7 @@ O testbench usa 4 vagas e envia seis dados, de A a F, com `tlast` em 1 só no ú
 
 A captura mostra a FIFO enchendo. Cada dado vai para uma vaga, e o `o_e_axis_tready` cai em 55 ns, quando a quarta é ocupada. O dado E fica esperando na entrada.
 
-![FIFO enchendo, no GTKWave](onda.png)
+![FIFO enchendo, no GTKWave](onda-fifo.png)
 
 ## Limitações
 
