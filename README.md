@@ -8,7 +8,7 @@ Projetos pequenos em VHDL que faço para aprender AXI4-Stream, redes-em-chip (No
 | --- | --- | --- |
 | [01-axis-reg](01-axis-reg) | Registrador AXI4-Stream de um estágio | Simulado |
 | [02-skid-buffer](02-skid-buffer) | Registrador com segunda posição e `tready` registrado | Simulado |
-| [03-axis-fifo](03-axis-fifo) | FIFO com interface AXI4-Stream | A fazer |
+| [03-axis-fifo](03-axis-fifo) | FIFO com interface AXI4-Stream | Simulado |
 
 ## Ferramentas
 
