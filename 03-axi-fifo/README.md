@@ -48,6 +48,10 @@ ghdl -e --std=08 tb_axis_fifo
 ghdl -r --std=08 tb_axis_fifo --wave=onda.ghw
 gtkwave onda.ghw
 ```
+Para simular usando o produtor/consumidor randômicos utilize
+```bash
+tb_axis_fifo_random.vhd
+```
 
 ## O teste
 
